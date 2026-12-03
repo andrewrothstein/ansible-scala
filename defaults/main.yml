@@ -1,5 +1,5 @@
 ---
-sbt_ver: 1.10.11
+sbt_ver: 2.1.2
 sbt_mirror: https://github.com/sbt/sbt/releases/download
 sbt_install_parent_dir: /usr/local
 sbt_tgz_checksums:
@@ -161,3 +161,87 @@ sbt_tgz_checksums:
   '1.10.10': sha256:91de4f1a75a97fe5fdff6d2e5e56ee59337c776a47608b0dff604451fd2c52fa
   # https://github.com/sbt/sbt/releases/download/v1.10.11/sbt-1.10.11.tgz
   '1.10.11': sha256:5034a64841b8a9cfb52a341e45b01df2b8c2ffaa87d8d2b0fe33c4cdcabd8f0c
+  # https://github.com/sbt/sbt/releases/download/v1.11.0/sbt-1.11.0.tgz
+  '1.11.0': sha256:ae8abe538fde8fc358ff3a9e6b01aae9646db1b9f91a46407485884303b28fb3
+  # https://github.com/sbt/sbt/releases/download/v1.11.1/sbt-1.11.1.tgz
+  '1.11.1': sha256:a554d36fddd2677abcd55b0a3f0dce03ab494e350ae32da2936e76c211d85ee4
+  # https://github.com/sbt/sbt/releases/download/v1.11.2/sbt-1.11.2.tgz
+  '1.11.2': sha256:84c7b9d8e20c5dc8356154a5b7146c0a8b86aba97268ce9fe1a585d2c8908f4f
+  # https://github.com/sbt/sbt/releases/download/v1.11.3/sbt-1.11.3.tgz
+  '1.11.3': sha256:3ea50915ac8b989b8b1fc9e24e594a60d3c181d43013fe964b15feb384483b3c
+  # https://github.com/sbt/sbt/releases/download/v1.11.4/sbt-1.11.4.tgz
+  '1.11.4': sha256:d4b5664264e1d752915f78cc39a49e681df6f61d1abf61cea6966cb221046ab6
+  # https://github.com/sbt/sbt/releases/download/v1.11.5/sbt-1.11.5.tgz
+  '1.11.5': sha256:949337a9a082d0148f8ab5058932467f69cae3c4c1619f4a19566ec0f1bb6492
+  # https://github.com/sbt/sbt/releases/download/v1.11.6/sbt-1.11.6.tgz
+  '1.11.6': sha256:ce4995e86acf7fdd57db78595cd6918c01781a6a741170e6409adba597e0d83d
+  # https://github.com/sbt/sbt/releases/download/v1.11.7/sbt-1.11.7.tgz
+  '1.11.7': sha256:1232818f91c39639a93bbe1108e12d94c7044a646a7847f1a3977b9e46716cd6
+  # https://github.com/sbt/sbt/releases/download/v1.12.0/sbt-1.12.0.tgz
+  '1.12.0': sha256:e4ade3f4bdbe1e7445be9acf02cb1b3574beb460362e17287e246b7eaf9bb952
+  # https://github.com/sbt/sbt/releases/download/v1.12.1/sbt-1.12.1.tgz
+  '1.12.1': sha256:ef0413dfdc177a0719ef9b1cb1841e99d41af29c9877cf601f1e67695142c3e9
+  # https://github.com/sbt/sbt/releases/download/v1.12.2/sbt-1.12.2.tgz
+  '1.12.2': sha256:97bb77df50ac33e3f8c87d1415c1d66bb58586f6fe032b7808fd783f949531f0
+  # https://github.com/sbt/sbt/releases/download/v1.12.3/sbt-1.12.3.tgz
+  '1.12.3': sha256:bd9e2964b9cab062f870dcbdfeca2c47ddb9cb3a47490a01db0f03742d7123f6
+  # https://github.com/sbt/sbt/releases/download/v1.12.4/sbt-1.12.4.tgz
+  '1.12.4': sha256:3a02d4cd9867fce25982f9b168c245ff4e478dd769415db542e5beeb9f9fb87a
+  # https://github.com/sbt/sbt/releases/download/v1.12.5/sbt-1.12.5.tgz
+  '1.12.5': sha256:f213d84b2efd01cc6b52799a9c92984a0c5d5f072b5ea41722ab8f979f289be0
+  # https://github.com/sbt/sbt/releases/download/v1.12.6/sbt-1.12.6.tgz
+  '1.12.6': sha256:c546b0591039017adde7f340e8ef9f86b9152ee90cfabb29850b8284d1c820af
+  # https://github.com/sbt/sbt/releases/download/v1.12.7/sbt-1.12.7.tgz
+  '1.12.7': sha256:97c4df53c5be538a5f1e6920b6c39beff5c44be731e88a7986fb00f9931c8b77
+  # https://github.com/sbt/sbt/releases/download/v1.12.8/sbt-1.12.8.tgz
+  '1.12.8': sha256:3c655b217a4c925372cf1975e8beff81995589a2d07efae870e8cc32573de1a6
+  # https://github.com/sbt/sbt/releases/download/v1.12.9/sbt-1.12.9.tgz
+  '1.12.9': sha256:94d2eda5486d343aebb24c675368c2d220880bbe540457917b65a844d7cb061c
+  # https://github.com/sbt/sbt/releases/download/v1.12.10/sbt-1.12.10.tgz
+  '1.12.10': sha256:cb23868a34fe2f4ce83c1ded7b0ab5efeba7de9a52f1e739b10b3ff8da844239
+  # https://github.com/sbt/sbt/releases/download/v1.12.11/sbt-1.12.11.tgz
+  '1.12.11': sha256:5f972a79d2a5bf8f29141a74c35e686bb0860a6b6ec677af892f94cf9b124645
+  # https://github.com/sbt/sbt/releases/download/v1.12.12/sbt-1.12.12.tgz
+  '1.12.12': sha256:84c6dd93c094577ce857d3b7ae450ef7ff88fceec099c8feb1cefac3e4b18a32
+  # https://github.com/sbt/sbt/releases/download/v1.12.13/sbt-1.12.13.tgz
+  '1.12.13': sha256:8267292e60235c60c2d25ea1a38f25c92d6ec47758d5222636b8c1ecf08cd5e7
+  # https://github.com/sbt/sbt/releases/download/v1.12.14/sbt-1.12.14.tgz
+  '1.12.14': sha256:cd17daae220ff264faa4251334522444518584f0eb2ee82da01523a9b9002b7e
+  # https://github.com/sbt/sbt/releases/download/v1.12.15/sbt-1.12.15.tgz
+  '1.12.15': sha256:d8c215f47b879002a030f930410d83e9d138015362411f62e294c145b9f8a931
+  # https://github.com/sbt/sbt/releases/download/v1.13.0/sbt-1.13.0.tgz
+  '1.13.0': sha256:06806805ffd26232727326216766ed4793b549f8c1e6ffeef2e610db7245b698
+  # https://github.com/sbt/sbt/releases/download/v1.13.1/sbt-1.13.1.tgz
+  '1.13.1': sha256:4a20e36c1642b6d5be34ef641d2ed6c8c0d464e6145283730d5566716e4083be
+  # https://github.com/sbt/sbt/releases/download/v2.0.0/sbt-2.0.0.tgz
+  '2.0.0': sha256:63088bd6309c5c006986d91649357ee7694c4e4a42dc9b6f51989f2f21e0ab92
+  # https://github.com/sbt/sbt/releases/download/v2.0.1/sbt-2.0.1.tgz
+  '2.0.1': sha256:750ec6198d7679a4c1810b8d4d634918ad121b0d7c64df689c0babdeb845d7b8
+  # https://github.com/sbt/sbt/releases/download/v2.0.2/sbt-2.0.2.tgz
+  '2.0.2': sha256:d8073ffd122cea950e34440fb3fe14120c471a0bf2843c72d27f25835ee724f9
+  # https://github.com/sbt/sbt/releases/download/v2.0.3/sbt-2.0.3.tgz
+  '2.0.3': sha256:b2cd0ac3a494734dbf10d80cad5c40ddd558cba4e0fa93c542835f806596f9a3
+  # https://github.com/sbt/sbt/releases/download/v2.0.4/sbt-2.0.4.tgz
+  '2.0.4': sha256:13253ee7a8b19f60f8c6dc100249619df19ed8869f8be783ab8d206aedfdc366
+  # https://github.com/sbt/sbt/releases/download/v2.0.5/sbt-2.0.5.tgz
+  '2.0.5': sha256:2a53c95403cb7fccd5da05d48cfe03ff4be573a3f3d0295a41963b109e756a18
+  # https://github.com/sbt/sbt/releases/download/v2.0.6/sbt-2.0.6.tgz
+  '2.0.6': sha256:60ce78a50b726b5b332a5277e363d67c028f16a3a15157f78a416c0b2949bc6d
+  # https://github.com/sbt/sbt/releases/download/v2.0.7/sbt-2.0.7.tgz
+  '2.0.7': sha256:439451520724253bbf22f3a34b0bad9379f18effb65a11755cd8bf705b7c202f
+  # https://github.com/sbt/sbt/releases/download/v2.0.8/sbt-2.0.8.tgz
+  '2.0.8': sha256:40c2a31786d36a286f0d9e8bfdf51181e5408c4f99eab85556e2bcd5e12eab44
+  # https://github.com/sbt/sbt/releases/download/v2.0.9/sbt-2.0.9.tgz
+  '2.0.9': sha256:351087fb5ad0d8b271f21b4c6f8e4912c8f6dbf81e1d06fe215bb165f14668b3
+  # https://github.com/sbt/sbt/releases/download/v2.0.10/sbt-2.0.10.tgz
+  '2.0.10': sha256:783fe0c278564e67fbd14ecaa9ace6b9433cf8ece0ad8f50ad436cb24622105c
+  # https://github.com/sbt/sbt/releases/download/v2.0.11/sbt-2.0.11.tgz
+  '2.0.11': sha256:d8409a244e97c3839f27c4f435f49421196c126a450d30f4cf53522d39e3c379
+  # https://github.com/sbt/sbt/releases/download/v2.0.12/sbt-2.0.12.tgz
+  '2.0.12': sha256:a797e1d940260c9d6e8a0a434ff8fc3247c1b711d2cf302bae62ae243293fe55
+  # https://github.com/sbt/sbt/releases/download/v2.1.0/sbt-2.1.0.tgz
+  '2.1.0': sha256:c26da34433ffa8a503682cc9b7d3789ed84305070b9f187948f0a41b82d76f10
+  # https://github.com/sbt/sbt/releases/download/v2.1.1/sbt-2.1.1.tgz
+  '2.1.1': sha256:54f99416b027f201d881326075bf85f20680d8c3f2b09415584829e868b34999
+  # https://github.com/sbt/sbt/releases/download/v2.1.2/sbt-2.1.2.tgz
+  '2.1.2': sha256:e6e647d04c8308507080993b0f41bed7e6a2964a3fc3482feeb52514930a8c64
