@@ -1,5 +1,5 @@
 ---
-sbt_ver: 2.1.2
+sbt_ver: 2.1.4
 sbt_mirror: https://github.com/sbt/sbt/releases/download
 sbt_install_parent_dir: /usr/local
 sbt_tgz_checksums:
@@ -245,3 +245,9 @@ sbt_tgz_checksums:
   '2.1.1': sha256:54f99416b027f201d881326075bf85f20680d8c3f2b09415584829e868b34999
   # https://github.com/sbt/sbt/releases/download/v2.1.2/sbt-2.1.2.tgz
   '2.1.2': sha256:e6e647d04c8308507080993b0f41bed7e6a2964a3fc3482feeb52514930a8c64
+  # https://github.com/sbt/sbt/releases/download/v1.13.2/sbt-1.13.2.tgz
+  '1.13.2': sha256:074d603e6ffded274e59d90e717de785c6912538b477e84f2443124eecb65025
+  # https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.tgz
+  '2.1.3': sha256:92ecf411faa20f338d2a51008abf02af699f1f3d179ff834493f256c9b079e55
+  # https://github.com/sbt/sbt/releases/download/v2.1.4/sbt-2.1.4.tgz
+  '2.1.4': sha256:1b767fcb1627d05eb1ede04f2287b182ba053d17f1b4f768e14c8cc0e2d85405
