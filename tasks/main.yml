@@ -10,6 +10,7 @@
     name: andrewrothstein.temurin
   vars:
     temurin_app: jdk
+    temurin_ver: '{{ sbt_temurin_ver }}'
 
 - name: Mkdir {{ sbt_install_dir }}
   become: true

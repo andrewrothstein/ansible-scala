@@ -1,6 +1,6 @@
 andrewrothstein.scala
 ===========================
-![Build Status](https://github.com/andrewrothstein/ansible-kubectl/actions/workflows/build.yml/badge.svg)
+![Build Status](https://github.com/andrewrothstein/ansible-scala/actions/workflows/build.yml/badge.svg)
 
 Installs [sbt](http://www.scala-sbt.org/) and bootstraps the compiler front-end.
 
