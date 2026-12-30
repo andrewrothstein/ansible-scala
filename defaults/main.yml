@@ -1,7 +1,14 @@
 ---
-sbt_ver: 2.1.2
+sbt_ver: 2.1.4
 sbt_mirror: https://github.com/sbt/sbt/releases/download
 sbt_install_parent_dir: /usr/local
+# sbt 2.x needs Java 17 or later; stay on an LTS release instead of temurin's
+# default, which follows the newest (often short-lived) Java version
+sbt_temurin_ver:
+  major: 25
+  minor: 0
+  patch: '5'
+  b: '8'
 sbt_tgz_checksums:
   # https://github.com/sbt/sbt/releases/download/v1.0.3/sbt-1.0.3.tgz
   '1.0.3': sha256:2374bf494132e7bf316fa2b83155f166fdf6b042ad70fa681e51e3fe8ad82c10
@@ -9,6 +16,8 @@ sbt_tgz_checksums:
   '1.0.4': sha256:813776f81b1dfa990fba11cd6d0120df3467bee00742b115f282a0e8e254e23f
   # https://github.com/sbt/sbt/releases/download/v1.1.0/sbt-1.1.0.tgz
   '1.1.0': sha256:9d8cb24b297507ed4c49b476d3050da0abe2c39f7e7d97ba6d48c1b17854e2d7
+  # https://github.com/sbt/sbt/releases/download/v1.1.1/sbt-1.1.1.tgz
+  '1.1.1': sha256:8a9072155578f06c861be406e7f9fe989b3770d8da4069dd3cb5ad6c6d25c03b
   # https://github.com/sbt/sbt/releases/download/v1.1.2/sbt-1.1.2.tgz
   '1.1.2': sha256:5f77ce41a8a1e1faedb5952a2348b3137b9e001d675f2a79c6316496754cd270
   # https://github.com/sbt/sbt/releases/download/v1.1.3/sbt-1.1.3.tgz
@@ -57,6 +66,8 @@ sbt_tgz_checksums:
   '1.3.9': sha256:ecd4e9b23a07d739065ecc2e00d040063a156131cbc9a9c0e9d8ca57966f641a
   # https://github.com/sbt/sbt/releases/download/v1.3.10/sbt-1.3.10.tgz
   '1.3.10': sha256:3060065764193651aa3fe860a17ff8ea9afc1e90a3f9570f0584f2d516c34380
+  # https://github.com/sbt/sbt/releases/download/v1.3.11/sbt-1.3.11.tgz
+  '1.3.11': sha256:7f01e767454c5b2cf65958d6628d06a769136698b2fdeeff8d85f850436d19a4
   # https://github.com/sbt/sbt/releases/download/v1.3.12/sbt-1.3.12.tgz
   '1.3.12': sha256:b4e72bb95f5be8f6a83451ef254c2bff008204456cadfcdd6d1ca4b981c58d57
   # https://github.com/sbt/sbt/releases/download/v1.3.13/sbt-1.3.13.tgz
@@ -77,6 +88,8 @@ sbt_tgz_checksums:
   '1.4.6': sha256:86a6f28e79966074101066ab1aa19267d0c8d44eae21daa93c9c6056ca6f9da4
   # https://github.com/sbt/sbt/releases/download/v1.4.7/sbt-1.4.7.tgz
   '1.4.7': sha256:c2a759fe40a3c21a16b5a88d00cd66f3af6f0721e4ea61b63942dfb83a2d54fd
+  # https://github.com/sbt/sbt/releases/download/v1.4.8/sbt-1.4.8.tgz
+  '1.4.8': sha256:59722dbda3d6d1d7ec7dc3e21d61a2e80023030a4243823eeeadd77ed9c5a39d
   # https://github.com/sbt/sbt/releases/download/v1.4.9/sbt-1.4.9.tgz
   '1.4.9': sha256:95468119f7641499367330a60a4b8a6211e6ea7f8bde7d647c67b19dd8fddb6e
   # https://github.com/sbt/sbt/releases/download/v1.5.0/sbt-1.5.0.tgz
@@ -245,3 +258,9 @@ sbt_tgz_checksums:
   '2.1.1': sha256:54f99416b027f201d881326075bf85f20680d8c3f2b09415584829e868b34999
   # https://github.com/sbt/sbt/releases/download/v2.1.2/sbt-2.1.2.tgz
   '2.1.2': sha256:e6e647d04c8308507080993b0f41bed7e6a2964a3fc3482feeb52514930a8c64
+  # https://github.com/sbt/sbt/releases/download/v1.13.2/sbt-1.13.2.tgz
+  '1.13.2': sha256:074d603e6ffded274e59d90e717de785c6912538b477e84f2443124eecb65025
+  # https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.tgz
+  '2.1.3': sha256:92ecf411faa20f338d2a51008abf02af699f1f3d179ff834493f256c9b079e55
+  # https://github.com/sbt/sbt/releases/download/v2.1.4/sbt-2.1.4.tgz
+  '2.1.4': sha256:1b767fcb1627d05eb1ede04f2287b182ba053d17f1b4f768e14c8cc0e2d85405

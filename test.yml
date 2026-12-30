@@ -11,3 +11,15 @@
     - name: Output of 'sbt --version'
       ansible.builtin.debug:
         msg: '{{ sbt_test_output.stdout }}'
+    - name: Checking that sbt is the version this role installed
+      ansible.builtin.assert:
+        that:
+          - "('sbt runner version: ' ~ sbt_ver) in sbt_test_output.stdout_lines"
+    - name: Checking the Java version on the login path
+      ansible.builtin.command: bash -lc 'java -version'
+      changed_when: false
+      register: java_test_output
+    - name: Checking that Java is the version this role installed
+      ansible.builtin.assert:
+        that:
+          - "('\"' ~ sbt_temurin_ver.major ~ '.' ~ sbt_temurin_ver.minor ~ '.' ~ sbt_temurin_ver.patch ~ '\"') in java_test_output.stderr"
